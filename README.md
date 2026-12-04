@@ -3,7 +3,7 @@
 [![Packet Tracer](https://img.shields.io/badge/Cisco-Packet%20Tracer-blue?logo=cisco)](https://www.netacad.com/)
 [![Network Security](https://img.shields.io/badge/Security-Hardened-red)](#network-security--hardening)
 
-An enterprise-grade, highly available multi-tier network topology built and simulated using **Cisco Packet Tracer**. This project demonstrates complete network design, routing redundancy, physical/logical security, and dynamic host configuration.
+An enterprise-style, highly available multi-tier network topology designed and simulated using **Cisco Packet Tracer**. This project demonstrates network design, routing redundancy, network segmentation, access controls, and dynamic host configuration in a lab environment.
 
 ---
 
@@ -32,7 +32,7 @@ An enterprise-grade, highly available multi-tier network topology built and simu
 
 ### 3. Network Security & Hardening
 * **Console Access Security:** Protected Console and Privileged EXEC modes with strong encryption.
-* **Remote Management:** Secured **VTY lines (Telnet/SSH)** for safe administrative access.
+* **Remote Management:** Configured **VTY lines** for remote administration. **SSH** provides encrypted management access; **Telnet** is unencrypted and should be limited to isolated lab testing.
 
 ---
 
